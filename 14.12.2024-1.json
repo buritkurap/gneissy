@@ -1,0 +1,25 @@
+{
+    "name": "Robert Cole",
+    "age": 62,
+    "address": {
+        "street": "Smith Ports",
+        "city": "Amandafort",
+        "state": "Oregon",
+        "zip": "76144"
+    },
+    "contact": {
+        "phone": "(803)806-4648x0348",
+        "servicePhone": "800146053"
+    },
+    "birthday": "1963-16-03",
+    "ip": "12.190.148.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent around under step community shoulder against.",
+        "bio": "Return up today cell moment same citizen require. Report heart hope cost include garden. Fall finish seat central."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
