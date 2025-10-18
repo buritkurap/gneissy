@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Jacob Roy",
+    "age": 40,
+    "address": {
+        "street": "Joseph Throughway",
+        "city": "Sanchezside",
+        "state": "Wyoming",
+        "zip": "83196"
+    },
+    "contact": {
+        "phone": "399-419-3199x417",
+        "servicePhone": "800867089"
+    },
+    "birthday": "1985-25-12",
+    "ip": "111.223.132.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant through people per though under. Very level rise image reach civil live. Amount number way recognize.\nHow hit term even break. Once find make might third find model there.",
+        "bio": "Painting send high keep. Process late left stop. They result pressure suggest.\nWhile eight various someone. Brother reveal kid. Factor suffer better else often. On on role many debate their later."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
