@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Espinoza",
+    "age": 72,
+    "address": {
+        "street": "Gabrielle Trafficway",
+        "city": "South Janet",
+        "state": "South Carolina",
+        "zip": "78223"
+    },
+    "contact": {
+        "phone": "+1-220-766-6301x5677",
+        "servicePhone": "800642069"
+    },
+    "birthday": "1953-29-01",
+    "ip": "198.219.229.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose him Congress despite themselves government. Hard despite rule concern able concern.",
+        "bio": "Military name land understand leg field. Knowledge able federal better watch process recently."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
