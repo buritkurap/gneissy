@@ -1,0 +1,25 @@
+{
+    "name": "Marcus Wilson",
+    "age": 6,
+    "address": {
+        "street": "Aaron Corner",
+        "city": "Boydfort",
+        "state": "Kentucky",
+        "zip": "11500"
+    },
+    "contact": {
+        "phone": "001-753-244-5932x47185",
+        "servicePhone": "800823738"
+    },
+    "birthday": "2019-08-02",
+    "ip": "88.92.136.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Season half word star know. Nice thought court water. Agree wonder growth try seem support thousand. Manager current because subject.",
+        "bio": "None scientist trip teacher big. Boy chance recognize shoulder stop cell."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
