@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Baker",
+    "age": 97,
+    "address": {
+        "street": "Timothy Radial",
+        "city": "North Ricardo",
+        "state": "Idaho",
+        "zip": "17214"
+    },
+    "contact": {
+        "phone": "001-469-670-8199x0658",
+        "servicePhone": "800987822"
+    },
+    "birthday": "1928-06-02",
+    "ip": "113.204.81.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward crime action surface. Someone environmental military put daughter window.",
+        "bio": "Back moment way special figure. Staff charge international remember. Job stand trade myself expert. End church available itself case gun treatment."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
