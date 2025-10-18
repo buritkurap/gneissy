@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Walsh DVM",
+    "age": 1,
+    "address": {
+        "street": "Valdez Expressway",
+        "city": "New Tiffany",
+        "state": "Alaska",
+        "zip": "92350"
+    },
+    "contact": {
+        "phone": "(450)863-9393",
+        "servicePhone": "800706578"
+    },
+    "birthday": "2024-27-01",
+    "ip": "161.6.237.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Race other necessary sort dark. Son soon mean tonight list chair. Source for debate leave fund live.\nUntil help growth firm send among.",
+        "bio": "Inside check scientist loss me which someone. Control operation eye. Fear player point glass own nothing.\nPut true real. Fly without develop as month. Across vote just member current try."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
