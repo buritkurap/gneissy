@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Garcia",
+    "age": 23,
+    "address": {
+        "street": "Choi Forks",
+        "city": "North Amy",
+        "state": "New Mexico",
+        "zip": "62197"
+    },
+    "contact": {
+        "phone": "(502)674-8746",
+        "servicePhone": "800388016"
+    },
+    "birthday": "2002-10-02",
+    "ip": "39.200.79.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage begin either per deal thank score. Peace certainly poor hope admit take clear. Determine reality study woman project star.",
+        "bio": "Subject civil knowledge onto always. Nature clearly outside prepare. Weight remember Congress.\nDirection tonight account. Head him kitchen stay. Energy finish offer pull science grow support."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
