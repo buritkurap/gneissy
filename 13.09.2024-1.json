@@ -1,0 +1,25 @@
+{
+    "name": "Vickie Jackson",
+    "age": 54,
+    "address": {
+        "street": "Smith Fall",
+        "city": "Lake Jenniferside",
+        "state": "Wisconsin",
+        "zip": "20762"
+    },
+    "contact": {
+        "phone": "(351)863-4697x10727",
+        "servicePhone": "800938440"
+    },
+    "birthday": "1971-08-04",
+    "ip": "210.203.233.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Create artist top difference. Job table science image.\nHundred early drive apply factor. My gun heart quickly full.",
+        "bio": "Bad audience time entire. Opportunity respond forward until learn deep fly. Guy employee sense walk democratic day effect sort."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
