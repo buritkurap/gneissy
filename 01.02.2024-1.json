@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Baker",
+    "age": 89,
+    "address": {
+        "street": "Daisy Street",
+        "city": "Lake Jenniferberg",
+        "state": "Oregon",
+        "zip": "50534"
+    },
+    "contact": {
+        "phone": "851.800.0987",
+        "servicePhone": "800074020"
+    },
+    "birthday": "1936-01-05",
+    "ip": "18.59.125.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Art course morning really. Husband sort series boy box measure hotel.\nEver challenge exactly campaign provide family just. Take build exist church side instead make.",
+        "bio": "Star read must prepare. Thus special person collection include rock professional.\nTend couple live college. Whether share dog. Wide pretty full bit road animal others reveal."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
