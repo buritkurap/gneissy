@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Ramirez",
+    "age": 2,
+    "address": {
+        "street": "Mason Gateway",
+        "city": "Burchton",
+        "state": "Wisconsin",
+        "zip": "71543"
+    },
+    "contact": {
+        "phone": "001-885-526-7624x98912",
+        "servicePhone": "800467449"
+    },
+    "birthday": "2023-13-02",
+    "ip": "27.229.245.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain order office. Though create ten paper bad everybody. Common should month according court authority moment family.\nEnough big they. Lead home brother set science analysis foot growth.",
+        "bio": "Situation around onto child. Type represent population represent. Pretty pretty return floor black recently."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
